@@ -24,6 +24,11 @@
       "id": "rights",
       "title": "Your rights and how to contact us",
       "body": "You can ask what is kept about you, ask for a message of yours to be deleted, or withdraw any consent at any time. Since the calculator stores nothing, these requests concern only contact-form messages. Use the contact form; it is the fastest way to reach the owner."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {

@@ -1,28 +1,25 @@
 {
-  "title": "Cookie Notice",
-  "description": "The cookies Timelapse Interval and Storage Planner uses: none beyond what the pages need to work. No advertising or tracking cookies.",
-  "h1": "Cookie Notice",
-  "heroText": "This site sets no advertising or tracking cookies, so there is no consent banner to click through. Here is what that means in detail.",
+  "title": "Cookie Policy — Timelapse Interval and Storage Planner",
+  "description": "Cookie Policy for Timelapse Interval and Storage Planner: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Timelapse Interval and Storage Planner. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "categories",
-      "title": "Cookie categories",
-      "body": "Essential: the pages work without storing anything about you, so the site sets no essential cookies of its own either. Analytics and advertising: none. No third-party advertising or tracking cookies are set."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "consent",
-      "title": "Consent",
-      "body": "Because no non-essential cookies are used, no cookie consent is required. Nothing about your visit is stored on your device by this site."
-    },
-    {
-      "id": "withdrawal",
-      "title": "Withdrawing consent",
-      "body": "If your browser holds cookies from earlier visits or from other sites, you can clear them any time in your browser's site-data settings. Clearing them costs nothing here — the site keeps no session you would lose."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-26"
   }
 }

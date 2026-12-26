@@ -1,0 +1,5 @@
+import {Header,Footer} from '../Layout'
+import type {NativeRouteProps} from '../native/registry'
+import {chromeLabels as t} from '../../lib/ui-strings'
+export function SiteHeader({config,route}:Pick<NativeRouteProps,'config'|'route'>){return <><a className="skip" href="#main">{t.skip}</a><Header menuLabel={t.menu} brand={<a href="/" className="brand">{config.brandLogo&&<img src={config.brandLogo} width="36" height="36" alt=""/>}{t.short}</a>} links={config.nav.map(link=><a href={link.href} key={link.href} aria-current={route.path===link.href?'page':undefined}>{link.label}</a>)}/></>}
+export function SiteFooter({config}:Pick<NativeRouteProps,'config'>){return <Footer smallprint={<><p>{config.footerNote}</p><a href="https://shipsite.ai">{t.credit}</a></>}>{config.footerGroups?.map(group=><div key={group.title}><strong>{group.title}</strong>{group.links.map(link=><a key={link.href} href={link.href}>{link.label}</a>)}</div>)}</Footer>}

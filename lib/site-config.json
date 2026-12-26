@@ -131,11 +131,11 @@
   {
     "path": "/cookies/",
     "contentKey": "cookies",
-    "title": "Cookie Notice",
+    "title": "Cookie Policy",
     "description": "The cookies Timelapse Interval and Storage Planner uses: none beyond what the pages need to work. No advertising or tracking cookies.",
     "index": false,
     "canonical": "/cookies/",
-    "navLabel": "Cookie Notice",
+    "navLabel": "Cookie Policy",
     "routeArchetype": "legal",
     "indexPolicy": "noindex",
     "publicExposure": true,
@@ -817,7 +817,7 @@
         "href": "/terms/"
       },
       {
-        "label": "Cookie Notice",
+        "label": "Cookie Policy",
         "href": "/cookies/"
       }
     ]
