@@ -6,479 +6,254 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Time Lapse Calculator – Interval, Photos & Storage",
-    "description": "Plan your time lapse before you shoot: get the capture interval, exact photo count, recording time and memory card size you need. Free, no sign-up.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Calculator",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "6ba65ff33d76db1cc2e4e9671177023d7a9ad4ff4e95706af10734837f8c8e17",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:b518286f71cc2a53d63561e745d87378b170d3f4826ec1177460496ff02260e3",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact",
-    "description": "Write to Timelapse Interval and Storage Planner about a result that looks wrong, a missing camera, or a privacy question. Here is what to include.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "6384031904f3953f3dfd80ac2d96044620e6cfa1e64aac994eabd93a5a205997",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:ac8a94d0fde7d03241c71ee1e1ddc0b9bf2c173b27d9325462f44d70d6dcd8a5",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy",
-    "description": "What Timelapse Interval and Storage Planner collects (almost nothing), where your numbers go (your own browser), and how to reach us.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "bbc7df8a375713f0d90b089466f5e3f4e1f2e5e29a50c6103501001cfb07d1df",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:e1415ee13f62a40cfc9ea7571bd5df04bebb87e33e82a47439f5f4ac0ad2e1ff",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use",
-    "description": "The simple terms for using Timelapse Interval and Storage Planner: free to use, results are planning estimates, no warranty.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "b08ea13d5fc62eb03cf42275a42249b773f0ea239259af1affb2fbba3d5f515b",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:65b34debae04446d1243199dd7f3792ed2c155d8614dbdc4adcce903827fc325",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy",
-    "description": "The cookies Timelapse Interval and Storage Planner uses: none beyond what the pages need to work. No advertising or tracking cookies.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ada2f8db85672a570a38ed4aa550e1e4fbc3818866d89783c8d840d77a39a07f",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:9e71659b0e4499a69d1469d6b203ef435d0b85dcba1253a5c092b8ee89112d3a",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Time Lapse Calculator – Interval, Photos & Storage",
+      "description": "Plan your time lapse before you shoot: get the capture interval, exact photo count, recording time and memory card size you need. Free, no sign-up.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Calculator",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "6ba65ff33d76db1cc2e4e9671177023d7a9ad4ff4e95706af10734837f8c8e17",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:b518286f71cc2a53d63561e745d87378b170d3f4826ec1177460496ff02260e3",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact",
+      "description": "Write to Timelapse Interval and Storage Planner about a result that looks wrong, a missing camera, or a privacy question. Here is what to include.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "6384031904f3953f3dfd80ac2d96044620e6cfa1e64aac994eabd93a5a205997",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:ac8a94d0fde7d03241c71ee1e1ddc0b9bf2c173b27d9325462f44d70d6dcd8a5",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy",
+      "description": "What Timelapse Interval and Storage Planner collects (almost nothing), where your numbers go (your own browser), and how to reach us.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "bbc7df8a375713f0d90b089466f5e3f4e1f2e5e29a50c6103501001cfb07d1df",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:e1415ee13f62a40cfc9ea7571bd5df04bebb87e33e82a47439f5f4ac0ad2e1ff",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use",
+      "description": "The simple terms for using Timelapse Interval and Storage Planner: free to use, results are planning estimates, no warranty.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b08ea13d5fc62eb03cf42275a42249b773f0ea239259af1affb2fbba3d5f515b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:65b34debae04446d1243199dd7f3792ed2c155d8614dbdc4adcce903827fc325",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy",
+      "description": "The cookies Timelapse Interval and Storage Planner uses: none beyond what the pages need to work. No advertising or tracking cookies.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ada2f8db85672a570a38ed4aa550e1e4fbc3818866d89783c8d840d77a39a07f",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:9e71659b0e4499a69d1469d6b203ef435d0b85dcba1253a5c092b8ee89112d3a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    }
+  ],
   "nav": [
-  {
-    "label": "Calculator",
-    "href": "/"
-  }
-],
+    {
+      "label": "Calculator",
+      "href": "/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#1f2e3d",
-  "surface": "#2b3d4f",
-  "text": "#eaf0f4",
-  "accent": "#e7952f",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "one committed dusk field holds the tool; content below steps",
-  "navigationModel": "thin header: square frame-tick mark and wordmark left, 'Calc",
-  "heroComposition": "one compact slab-serif title line on the dusk ground; the to",
-  "radiusFamily": "tool card 18px, controls and buttons 10px, ruler ticks 3px,",
-  "buttonGeometry": "48px tall, 22px side padding, 10px radius; one amber filled",
-  "surfaceTreatment": "lightness steps only: dusk slate ground, one-step-lighter to",
-  "backgroundTexture": "none: two flat planes; the frame ruler exists only inside th",
-  "dataDisplay": "results as a frame ruler: the ideal interval marked on an ev",
-  "iconLanguage": "almost none: the frame-tick brand mark, one copy icon, plain",
-  "sectionSequence": [
-    "tool-with-result-well",
-    "how-the-math-works-worked-example",
-    "about-this-planner-field-photo",
-    "limitations-cards",
-    "faq",
-    "closing-action-back-to-the-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "the ruler's interval marker slides to its place in 250ms on",
-    "result numbers swap instantly, no animation",
-    "prefers-reduced-motion shows the final ruler at once"
-  ],
-  "typeScale": 1.4,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 70,
-  "maxWidth": 1120,
-  "colors": {
     "background": "#1f2e3d",
     "surface": "#2b3d4f",
     "text": "#eaf0f4",
     "accent": "#e7952f",
-    "secondary": "#7fa3b8",
-    "gradient": {
-      "angle": 165,
-      "from": "#373a3b",
-      "to": "#5b4d39"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "one committed dusk field holds the tool; content below steps",
+    "navigationModel": "thin header: square frame-tick mark and wordmark left, 'Calc",
+    "heroComposition": "one compact slab-serif title line on the dusk ground; the to",
+    "radiusFamily": "tool card 18px, controls and buttons 10px, ruler ticks 3px,",
+    "buttonGeometry": "48px tall, 22px side padding, 10px radius; one amber filled",
+    "surfaceTreatment": "lightness steps only: dusk slate ground, one-step-lighter to",
+    "backgroundTexture": "none: two flat planes; the frame ruler exists only inside th",
+    "dataDisplay": "results as a frame ruler: the ideal interval marked on an ev",
+    "iconLanguage": "almost none: the frame-tick brand mark, one copy icon, plain",
+    "sectionSequence": [
+      "tool-with-result-well",
+      "how-the-math-works-worked-example",
+      "about-this-planner-field-photo",
+      "limitations-cards",
+      "faq",
+      "closing-action-back-to-the-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "the ruler's interval marker slides to its place in 250ms on",
+      "result numbers swap instantly, no animation",
+      "prefers-reduced-motion shows the final ruler at once"
+    ],
+    "typeScale": 1.4,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 70,
+    "maxWidth": 1120,
+    "colors": {
+      "background": "#1f2e3d",
+      "surface": "#2b3d4f",
+      "text": "#eaf0f4",
+      "accent": "#e7952f",
+      "secondary": "#7fa3b8",
+      "gradient": {
+        "angle": 165,
+        "from": "#373a3b",
+        "to": "#5b4d39"
+      },
+      "font": "'Public Sans', 'Helvetica Neue', sans-serif",
+      "headingFont": "'Zilla Slab', Georgia, serif"
     },
-    "font": "'Public Sans', 'Helvetica Neue', sans-serif",
-    "headingFont": "'Zilla Slab', Georgia, serif"
-  },
-  "variantDefaults": {
-    "hero": "one compact title line, no eyebrow, no badge, no second para",
-    "tool": "",
-    "cards": "plain note blocks on a tone step, no icon tiles",
-    "faq": "question 17px semibold, answer directly under, no divider li",
-    "footer": "one step deeper slate band: mark and wordmark left, two link",
-    "table": "header 14px quiet colour, tabular figures, one faint row lin",
-    "primary": "",
-    "secondary": "",
-    "notready": "",
-    "input": "",
-    "select": "",
-    "slider": ""
-  },
-  "aestheticDirection": "dusk field frame-ruler",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.15,
-      "section": 1.2
+    "variantDefaults": {
+      "hero": "one compact title line, no eyebrow, no badge, no second para",
+      "tool": "",
+      "cards": "plain note blocks on a tone step, no icon tiles",
+      "faq": "question 17px semibold, answer directly under, no divider li",
+      "footer": "one step deeper slate band: mark and wordmark left, two link",
+      "table": "header 14px quiet colour, tabular figures, one faint row lin",
+      "primary": "",
+      "secondary": "",
+      "notready": "",
+      "input": "",
+      "select": "",
+      "slider": ""
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.8,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Plan the shot before you pack.",
-    "lede": "Plan your capture interval, photo count, recording time and storage before you set up your camera."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "dusk field frame-ruler",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.15,
+        "section": 1.2
       },
-      {
-        "type": "hero",
-        "variant": "one compact title line reading as the tool's title, nothing"
-      },
-      {
-        "type": "tool",
-        "variant": "planner bench on one card: clip+fps paired on a row, recordi",
-        "label": "Time Lapse Calculator",
-        "capability": "timelapse-planner",
-        "motion": "the ruler's interval marker slides to its place (250ms) when"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "plain numbered steps at text size, no circles",
-                "source": "how-it-works"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "table",
-                "variant": "worked-example table, tabular figures, header quiet, no vert",
-                "source": "how-it-works"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "prose",
-                "source": "about"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "source": "about"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "cards",
-        "variant": "plain note blocks on a tone step, no icon tiles",
-        "source": "limitations"
-      },
-      {
-        "type": "faq",
-        "variant": "question 17px semibold, answer directly under, no divider li",
-        "label": "Questions shooters ask"
-      },
-      {
-        "type": "actions",
-        "variant": "one closing line and one amber button linking back to #tool",
-        "label": "Plan my shot"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one compact title line 'Contact' with the one-sentence promi"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "plain note blocks, one per reason to write",
-                  "source": "what-to-write"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "cards",
-          "variant": "plain note blocks, no icon tiles",
-          "source": "what-we-cannot-help"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Plan the shot before you pack.",
+      "lede": "Plan your capture interval, photo count, recording time and storage before you set up your camera."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "compact title line on the pale content band"
-        },
-        {
-          "type": "prose",
-          "source": "data"
-        },
-        {
-          "type": "prose",
-          "source": "contact-form"
-        },
-        {
-          "type": "prose",
-          "source": "processors"
-        },
-        {
-          "type": "prose",
-          "source": "rights"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "compact title line on the pale content band"
-        },
-        {
-          "type": "prose",
-          "source": "use"
-        },
-        {
-          "type": "prose",
-          "source": "estimates"
-        },
-        {
-          "type": "prose",
-          "source": "warranty-liability"
-        },
-        {
-          "type": "prose",
-          "source": "independence"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "compact title line on the pale content band"
-        },
-        {
-          "type": "prose",
-          "source": "categories"
-        },
-        {
-          "type": "prose",
-          "source": "consent"
-        },
-        {
-          "type": "prose",
-          "source": "withdrawal"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -568,260 +343,497 @@
         }
       ]
     }
-  }
-},
-  "capabilities": [
-  {
-    "id": "timelapse-planner",
-    "title": "Time Lapse Calculator",
-    "summary": "Computes capture interval, photo count, total recording time and storage from clip length, frame rate, recording time and photo size; the interval is placed against the camera's nearest supported step from the camera select beside the field",
-    "operation": "formula",
-    "params": {
-      "expression": "(record_hours * 3600 + record_minutes * 60) / (clip_minutes * 60 * fps - 1)",
-      "precision": 2,
-      "unit": "s"
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Every value stays in the visitor's browser; nothing is uploaded, logged or stored.",
-    "inputs": [
-      {
-        "id": "clip_minutes",
-        "kind": "number",
-        "label": "Clip length (minutes)",
-        "required": true
-      },
-      {
-        "id": "fps",
-        "kind": "select",
-        "label": "Frames per second",
-        "required": true,
-        "options": [
+  },
+  "routeCompositions": {
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "value": "24",
-            "label": "24 fps"
+            "type": "nav"
           },
           {
-            "value": "25",
-            "label": "25 fps"
+            "type": "hero",
+            "variant": "one compact title line 'Contact' with the one-sentence promi"
           },
           {
-            "value": "30",
-            "label": "30 fps"
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "plain note blocks, one per reason to write",
+                    "source": "what-to-write"
+                  }
+                ]
+              }
+            ]
           },
           {
-            "value": "60",
-            "label": "60 fps"
+            "type": "cards",
+            "variant": "plain note blocks, no icon tiles",
+            "source": "what-we-cannot-help"
+          },
+          {
+            "type": "footer"
           }
         ]
-      },
-      {
-        "id": "record_hours",
-        "kind": "number",
-        "label": "Recording time — hours",
-        "required": true
-      },
-      {
-        "id": "record_minutes",
-        "kind": "number",
-        "label": "Recording time — minutes",
-        "required": true
-      },
-      {
-        "id": "photo_mb",
-        "kind": "number",
-        "label": "Image file size (MB)",
-        "required": true
       }
-    ],
-    "outputs": [
-      {
-        "kind": "value",
-        "label": "Capture interval"
-      },
-      {
-        "kind": "table",
-        "label": "Full plan: photos, storage, suggested card"
-      }
-    ],
-    "states": {
-      "idle": "fields hold sensible defaults (20 s clip, 24 fps, 2 h recording, 24 MB); the res",
-      "working": "instant local recompute, no spinner needed; the primary reads 'Plan my shot' thr",
-      "success": "interval, photo count, recording time and storage shown with the frame ruler; 'C",
-      "error": "the offending field's label turns red with a hint by the field; no modal",
-      "empty": "before any edit the result area shows nothing, no placeholder figures"
     },
-    "validation": [
-      {
-        "id": "positive-clip",
-        "rule": "clip_minutes 0",
-        "message": "Enter a clip length above 0 minutes."
-      },
-      {
-        "id": "positive-recording",
-        "rule": "record_hours + record_minutes 0",
-        "message": "Enter how long you will shoot."
-      },
-      {
-        "id": "fps-supported",
-        "rule": "fps is one of the listed rates",
-        "message": "Pick a frame rate from the list."
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "compact title line on the pale content band"
+          },
+          {
+            "type": "prose",
+            "source": "data"
+          },
+          {
+            "type": "prose",
+            "source": "contact-form"
+          },
+          {
+            "type": "prose",
+            "source": "processors"
+          },
+          {
+            "type": "prose",
+            "source": "rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
       }
-    ],
-    "limits": {
-      "maxInputBytes": 1024,
-      "notes": "Camera-interval matching reads the computed interval against a small in-page table of the selected camera's supported steps and states the nearest step and its effect; it is advisory — the camera manu"
     },
-    "telemetry": [
-      "timelapse-planner-run"
-    ]
-  }
-],
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "compact title line on the pale content band"
+          },
+          {
+            "type": "prose",
+            "source": "use"
+          },
+          {
+            "type": "prose",
+            "source": "estimates"
+          },
+          {
+            "type": "prose",
+            "source": "warranty-liability"
+          },
+          {
+            "type": "prose",
+            "source": "independence"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "compact title line on the pale content band"
+          },
+          {
+            "type": "prose",
+            "source": "categories"
+          },
+          {
+            "type": "prose",
+            "source": "consent"
+          },
+          {
+            "type": "prose",
+            "source": "withdrawal"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line reading as the tool's title, nothing"
+          },
+          {
+            "type": "tool",
+            "variant": "planner bench on one card: clip+fps paired on a row, recordi",
+            "label": "Time Lapse Calculator",
+            "capability": "timelapse-planner",
+            "motion": "the ruler's interval marker slides to its place (250ms) when"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "plain numbered steps at text size, no circles",
+                    "source": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "table",
+                    "variant": "worked-example table, tabular figures, header quiet, no vert",
+                    "source": "how-it-works"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "about"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "source": "about"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "plain note blocks on a tone step, no icon tiles",
+            "source": "limitations"
+          },
+          {
+            "type": "faq",
+            "variant": "question 17px semibold, answer directly under, no divider li",
+            "label": "Questions shooters ask"
+          },
+          {
+            "type": "actions",
+            "variant": "one closing line and one amber button linking back to #tool",
+            "label": "Plan my shot"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "timelapse-planner",
+      "title": "Time Lapse Calculator",
+      "summary": "Computes capture interval, photo count, total recording time and storage from clip length, frame rate, recording time and photo size; the interval is placed against the camera's nearest supported step from the camera select beside the field",
+      "operation": "formula",
+      "params": {
+        "expression": "(record_hours * 3600 + record_minutes * 60) / (clip_minutes * 60 * fps - 1)",
+        "precision": 2,
+        "unit": "s"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Every value stays in the visitor's browser; nothing is uploaded, logged or stored.",
+      "inputs": [
+        {
+          "id": "clip_minutes",
+          "kind": "number",
+          "label": "Clip length (minutes)",
+          "required": true
+        },
+        {
+          "id": "fps",
+          "kind": "select",
+          "label": "Frames per second",
+          "required": true,
+          "options": [
+            {
+              "value": "24",
+              "label": "24 fps"
+            },
+            {
+              "value": "25",
+              "label": "25 fps"
+            },
+            {
+              "value": "30",
+              "label": "30 fps"
+            },
+            {
+              "value": "60",
+              "label": "60 fps"
+            }
+          ]
+        },
+        {
+          "id": "record_hours",
+          "kind": "number",
+          "label": "Recording time — hours",
+          "required": true
+        },
+        {
+          "id": "record_minutes",
+          "kind": "number",
+          "label": "Recording time — minutes",
+          "required": true
+        },
+        {
+          "id": "photo_mb",
+          "kind": "number",
+          "label": "Image file size (MB)",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "value",
+          "label": "Capture interval"
+        },
+        {
+          "kind": "table",
+          "label": "Full plan: photos, storage, suggested card"
+        }
+      ],
+      "states": {
+        "idle": "fields hold sensible defaults (20 s clip, 24 fps, 2 h recording, 24 MB); the res",
+        "working": "instant local recompute, no spinner needed; the primary reads 'Plan my shot' thr",
+        "success": "interval, photo count, recording time and storage shown with the frame ruler; 'C",
+        "error": "the offending field's label turns red with a hint by the field; no modal",
+        "empty": "before any edit the result area shows nothing, no placeholder figures"
+      },
+      "validation": [
+        {
+          "id": "positive-clip",
+          "rule": "clip_minutes 0",
+          "message": "Enter a clip length above 0 minutes."
+        },
+        {
+          "id": "positive-recording",
+          "rule": "record_hours + record_minutes 0",
+          "message": "Enter how long you will shoot."
+        },
+        {
+          "id": "fps-supported",
+          "rule": "fps is one of the listed rates",
+          "message": "Pick a frame rate from the list."
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 1024,
+        "notes": "Camera-interval matching reads the computed interval against a small in-page table of the selected camera's supported steps and states the nearest step and its effect; it is advisory — the camera manu"
+      },
+      "telemetry": [
+        "timelapse-planner-run"
+      ]
+    }
+  ],
   "toolSpecs": [],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["formula"],"requiresAuth":false,"requiresBilling":false},
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "formula"
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "314812c6f12d8e2018622b0ab0f75a83fef8a2b18179536f39ef4b9d9c455cb0",
   "assetPlan": [
-  {
-    "path": "/images/dusk-tripod.png",
-    "subject": "A camera on a tripod under a dusk sky, set up and waiting for the intervalometer to fire",
-    "purpose": "",
-    "alt": "A camera mounted on a tripod under a dusk sky",
-    "source": "https://images.pexels.com/photos/36617348/pexels-photo-36617348.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/silhouette-of-camera-against-vibrant-sunset-sky-36617348/",
-    "license": "pexels-license",
-    "attribution": "Nothing Ahead via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "about",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "square-cut flush to its column below the tool, caption 13px at the left edge, no frame or shadow",
-    "shape": "square cut to the column width",
-    "caption": "A camera set and waiting on its tripod — the run this planner sizes before you leave."
-  },
-  {
-    "path": "/images/entities/example-photos.svg",
-    "subject": "Number of photos",
-    "purpose": "",
-    "alt": "Number of photos",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "example-photos",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/example-interval.svg",
-    "subject": "Capture interval",
-    "purpose": "",
-    "alt": "Capture interval",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "example-interval",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/example-storage.svg",
-    "subject": "Timelapse storage",
-    "purpose": "",
-    "alt": "Timelapse storage",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "example-storage",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/example-card.svg",
-    "subject": "Suggested card",
-    "purpose": "",
-    "alt": "Suggested card",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "example-card",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/dusk-tripod.png",
+      "subject": "A camera on a tripod under a dusk sky, set up and waiting for the intervalometer to fire",
+      "purpose": "",
+      "alt": "A camera mounted on a tripod under a dusk sky",
+      "source": "https://images.pexels.com/photos/36617348/pexels-photo-36617348.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/silhouette-of-camera-against-vibrant-sunset-sky-36617348/",
+      "license": "pexels-license",
+      "attribution": "Nothing Ahead via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "about",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "square-cut flush to its column below the tool, caption 13px at the left edge, no frame or shadow",
+      "shape": "square cut to the column width",
+      "caption": "A camera set and waiting on its tripod — the run this planner sizes before you leave."
+    },
+    {
+      "path": "/images/entities/example-photos.svg",
+      "subject": "Number of photos",
+      "purpose": "",
+      "alt": "Number of photos",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-photos",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/example-interval.svg",
+      "subject": "Capture interval",
+      "purpose": "",
+      "alt": "Capture interval",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-interval",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/example-storage.svg",
+      "subject": "Timelapse storage",
+      "purpose": "",
+      "alt": "Timelapse storage",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-storage",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/example-card.svg",
+      "subject": "Suggested card",
+      "purpose": "",
+      "alt": "Suggested card",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-card",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#1F2E3D;--surface:#2B3D4F;--surface-alt:#EDF1F3;--text:#EAF0F4;--ink:#243038;--accent:#E7952F;--on-accent:#241203;--secondary:#7FA3B8;--line:#3A4E60;--radius:10px;--radius-card:18px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif;line-height:1.6}h1,h2,h3{font-family:'Zilla Slab',serif;font-weight:600;letter-spacing:-0.01em}.ss-hero{background:var(--background)}.ss-section{background:var(--surface-alt);color:var(--ink)}.ss-section h2,.ss-section h3{color:var(--ink)}.ss-tool{background:var(--surface);border-radius:var(--radius-card)}.ss-field-control{background:#22333F;border:1.5px solid var(--line);border-radius:var(--radius);color:var(--text);min-height:48px}.ss-field-control:hover{border-color:#54707F}.ss-field-control:focus-visible{outline:2px solid var(--accent);outline-offset:1px}.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius);min-height:48px;font-weight:600}.ss-primary:hover{background:#F0A649}.ss-primary:active{background:#D0831F}.ss-primary[aria-disabled='true']{opacity:.45;cursor:not-allowed}.ss-primary:focus-visible{outline:2px solid var(--text);outline-offset:2px}.ss-secondary,.ss-footer a{color:var(--secondary)}.ss-footer{background:#182531}.frame-ruler .tick{width:3px;background:var(--line)}.frame-ruler .tick.marked{background:var(--accent)}a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "timelapse-planner"
+    "executableCapabilityIds": [
+      "timelapse-planner"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;700&display=swap"],
   "ogImage": "/images/dusk-tripod.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Tool",
-    "links": [
-      {
-        "label": "Time Lapse Calculator",
-        "href": "/"
-      }
-    ]
-  },
-  {
-    "title": "Site",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      },
-      {
-        "label": "Privacy Policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of Use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie Policy",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Tool",
+      "links": [
+        {
+          "label": "Time Lapse Calculator",
+          "href": "/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
   "footerNote": "Timelapse Interval and Storage Planner is an independent site run by its owner, not affiliated with any camera manufacturer. Results are planning estimates — verify them with your own gear before a long shoot."
 }
