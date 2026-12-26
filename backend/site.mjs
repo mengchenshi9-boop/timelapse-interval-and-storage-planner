@@ -21,7 +21,10 @@ export async function receive(req,env,contact){
  const email=typeof b?.email==='string'?b.email.trim():'',message=typeof b?.message==='string'?b.message.trim():''
  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>254)return fail(400,'invalid_input')
  if(!message||message.length>5000)return fail(400,'invalid_input')
- const result=await env.DB.prepare('INSERT INTO shipsite_contact_messages (id,email,message,created_at) VALUES (?,?,?,?)').bind(id,email,message,time).run()
+ const msgId='msg_'+[...crypto.getRandomValues(new Uint8Array(8))].map(x=>x.toString(16).padStart(2,'0')).join('')
+ const payload=JSON.stringify({name:typeof b?.name==='string'?b.name:'',email,message})
+ const path=new URL(req.url).pathname
+ const result=await env.DB.prepare('INSERT INTO shipsite_contact_messages (id,path,payload,created_at) VALUES (?,?,?,?)').bind(msgId,path,payload,time).run()
  if(result.meta.changes!==1)throw Error()
  }else{
  if(!/^(page_view|task_start|task_complete|task_error|cta_click|download|export|contact_submit)$/.test(b?.name))return fail(400,'invalid_event')
