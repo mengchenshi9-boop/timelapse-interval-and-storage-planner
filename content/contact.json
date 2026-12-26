@@ -1,0 +1,47 @@
+{
+  "title": "Contact",
+  "description": "Write to Timelapse Interval and Storage Planner about a result that looks wrong, a missing camera, or a privacy question. Here is what to include.",
+  "h1": "Contact",
+  "heroText": "The quickest way to reach the site is the message form below. Messages are read by the site's owner, and most get a reply within a few days.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "What visitors most often write in about, and what to include so it can be acted on.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the four numbers you entered, the result you got, and the result you expected. That is enough to reproduce the calculation and fix or explain it."
+        },
+        {
+          "title": "A camera to add",
+          "body": "Name the camera model and, if you know it, where its supported interval steps are documented. Suggestions for the calculator itself are welcome too."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Ask anything about how the site handles data. The privacy policy describes the handling; the form is the way to reach a person about it."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What this site cannot help with",
+      "body": "Two things the site genuinely cannot do, said once. For the tool itself, head back to the [time lapse calculator](/).",
+      "items": [
+        {
+          "title": "Gear and technique advice",
+          "body": "This is a calculation site, not a photography help desk. For shooting technique, camera repairs or refunds on gear, contact the manufacturer or the shop you bought from."
+        },
+        {
+          "title": "Your footage",
+          "body": "The site never receives your photos or video, so nothing here can recover, edit or grade footage you have already shot."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

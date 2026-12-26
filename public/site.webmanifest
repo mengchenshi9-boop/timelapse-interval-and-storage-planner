@@ -1,0 +1,16 @@
+{
+  "name": "Timelapse Interval and Storage Planner",
+  "short_name": "Timelapse Interval and S",
+  "description": "Free browser time lapse calculator: plan interval, photo count, recording time and storage, and match the interval to your camera's supported settings.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#1f2e3d",
+  "theme_color": "#1f2e3d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

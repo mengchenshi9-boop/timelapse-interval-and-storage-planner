@@ -1,0 +1,28 @@
+{
+  "title": "Cookie Notice",
+  "description": "The cookies Timelapse Interval and Storage Planner uses: none beyond what the pages need to work. No advertising or tracking cookies.",
+  "h1": "Cookie Notice",
+  "heroText": "This site sets no advertising or tracking cookies, so there is no consent banner to click through. Here is what that means in detail.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "categories",
+      "title": "Cookie categories",
+      "body": "Essential: the pages work without storing anything about you, so the site sets no essential cookies of its own either. Analytics and advertising: none. No third-party advertising or tracking cookies are set."
+    },
+    {
+      "id": "consent",
+      "title": "Consent",
+      "body": "Because no non-essential cookies are used, no cookie consent is required. Nothing about your visit is stored on your device by this site."
+    },
+    {
+      "id": "withdrawal",
+      "title": "Withdrawing consent",
+      "body": "If your browser holds cookies from earlier visits or from other sites, you can clear them any time in your browser's site-data settings. Clearing them costs nothing here — the site keeps no session you would lose."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

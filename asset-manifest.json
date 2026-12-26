@@ -1,0 +1,11 @@
+{
+  "available": [
+    "/images/dusk-tripod.png",
+    "/images/vision-manifest.json",
+    "/images/entities/example-photos.svg",
+    "/images/entities/example-interval.svg",
+    "/images/entities/example-storage.svg",
+    "/images/entities/example-card.svg"
+  ],
+  "missing": []
+}

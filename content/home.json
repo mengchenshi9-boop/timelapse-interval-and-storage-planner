@@ -1,0 +1,184 @@
+{
+  "title": "Time Lapse Calculator – Interval, Photos & Storage",
+  "description": "Plan your time lapse before you shoot: get the capture interval, exact photo count, recording time and memory card size you need. Free, no sign-up.",
+  "h1": "Time Lapse Calculator",
+  "heroText": "Enter your clip length, frame rate, total recording time and image file size, and this time lapse calculator gives you the capture interval, the exact number of photos and the storage you need — free, right in your browser, with no sign-up and nothing uploaded.",
+  "ctas": [
+    {
+      "label": "Plan my shot",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the calculation works",
+      "body": "One formula governs every output, so the numbers always agree with each other.",
+      "steps": [
+        {
+          "title": "Count the frames",
+          "body": "photos = clip length × frames per second. A 20-second clip at 24 fps needs 480 frames. 24 fps is the usual playback rate for smooth motion."
+        },
+        {
+          "title": "Find the interval",
+          "body": "interval = total recording time ÷ (photos − 1). The first frame fires at t=0 and none fires at the end, so one fewer gap than frames is the exact count."
+        },
+        {
+          "title": "Check your camera",
+          "body": "The interval is rounded to the nearest setting your camera actually offers in its camera interval settings. A slightly longer interval stretches total recording time; a shorter one leaves margin."
+        },
+        {
+          "title": "Size the card",
+          "body": "storage = photos × image file size. The tool suggests the next memory card size above that total, so you never fill the card on the last hour."
+        }
+      ],
+      "table": {
+        "caption": "Worked example: 20-second clip at 24 fps, shooting for 2 hours, 24 MB per photo",
+        "columns": [
+          "Output",
+          "Value",
+          "How it is derived"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Number of photos",
+              "480",
+              "20 s × 24 fps"
+            ],
+            "status": "working",
+            "recordKey": "example-photos"
+          },
+          {
+            "cells": [
+              "Capture interval",
+              "15 s",
+              "7200 s ÷ (480 − 1), rounded to a standard setting"
+            ],
+            "status": "working",
+            "recordKey": "example-interval"
+          },
+          {
+            "cells": [
+              "Timelapse storage",
+              "about 11.3 GB",
+              "480 × 24 MB"
+            ],
+            "status": "working",
+            "recordKey": "example-storage"
+          },
+          {
+            "cells": [
+              "Suggested card",
+              "32 GB",
+              "next size above the total"
+            ],
+            "status": "working",
+            "recordKey": "example-card"
+          }
+        ]
+      }
+    },
+    {
+      "id": "about",
+      "title": "About this planner",
+      "body": "Timelapse Interval and Storage Planner is an independent site run by its owner. It exists for one job: working out the capture interval, frame count, recording time and storage for a shoot before you pack the camera. Everything runs in your browser — your numbers never leave your device, and the tool is free with no account. A reference point for the same job is [Omni Calculator's time lapse calculator](https://www.omnicalculator.com/other/time-lapse), which solves a standard seven-parameter sequence (page read 30 Dec 2026). This planner keeps to the same math but states its counting rule openly and checks the result against the intervals a camera can actually fire. If a result looks wrong, or your camera is missing from the comparison, write to us through the [contact form](/contact/)."
+    },
+    {
+      "id": "limitations",
+      "title": "What the estimate does and does not cover",
+      "body": "Every result is a planning estimate, not a substitute for checking your own gear before the shoot.",
+      "items": [
+        {
+          "title": "Fixed intervals only",
+          "body": "The math assumes one constant capture interval throughout. A holy grail timelapse running from daylight into night changes exposure along the way — plan the interval here, then ride the exposure in the field."
+        },
+        {
+          "title": "Night sky timelapse",
+          "body": "The interval must be longer than each exposure plus the camera's processing time, or frames get skipped. Plan accordingly before a night shoot."
+        },
+        {
+          "title": "Verify with test shots",
+          "body": "Shoot a two-minute test at your chosen interval and confirm the frame count and file size on the card before committing hours to the full run."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does the exact photo count matter?",
+      "answer": "Your clip length is the photo count divided by the frame rate, so one missing frame shortens the finished video. Intervalometers also count differently: some fire the first frame immediately, others after one full interval. Knowing the exact number your camera will take lets you predict the clip length instead of guessing."
+    },
+    {
+      "question": "My camera only offers fixed interval steps. What do I do?",
+      "answer": "Pick the nearest step your camera supports and let the rest of the plan follow. Shorter than the ideal interval means more photos and a smoother clip; longer means fewer photos and a longer total recording time. The camera's manual lists the exact steps it offers — check it before you set out."
+    },
+    {
+      "question": "How much spare memory card should I carry?",
+      "answer": "Advertised card capacity is measured in different units than file sizes, so a '64 GB' card holds slightly less than 64,000 MB of photos. Add roughly 15–20% margin over the calculated storage, and keep a spare card for the test frames and any second take."
+    },
+    {
+      "question": "Can I use these numbers for a sunset-to-night shoot?",
+      "answer": "The interval and photo count stay valid as long as you keep one constant interval. What changes is exposure: as the light drops you open the shutter longer, and each exposure plus processing must still fit inside the interval. Plan the math here, then adjust exposure settings during the shoot."
+    },
+    {
+      "question": "What happens to the numbers I enter?",
+      "answer": "Nothing is stored. The calculation runs in your browser, no values are uploaded, and the site sets no advertising or tracking cookies — the [privacy policy](/privacy/) and [cookie notice](/cookies/) explain exactly what the site does and does not keep. The [terms of use](/terms/) cover the rest."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Timelapse Interval and Storage Planner",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any (runs in the browser)",
+        "description": "Free browser-based time lapse calculator: capture interval, photo count, recording time and storage, checked against camera-supported intervals.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does the exact photo count matter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your clip length is the photo count divided by the frame rate, so one missing frame shortens the finished video. Intervalometers also count differently: some fire the first frame immediately, others after one full interval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "My camera only offers fixed interval steps. What do I do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pick the nearest step your camera supports. Shorter than the ideal interval means more photos and a smoother clip; longer means fewer photos and a longer total recording time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much spare memory card should I carry?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Add roughly 15–20% margin over the calculated storage, and keep a spare card for test frames and a second take."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use these numbers for a sunset-to-night shoot?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The interval and photo count stay valid with one constant interval; exposure changes along the way and must still fit inside the interval."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

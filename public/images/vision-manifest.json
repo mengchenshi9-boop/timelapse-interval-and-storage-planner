@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26T01:52:36.736Z",
+  "assets": {
+    "/images/dusk-tripod.png": {
+      "path": "/images/dusk-tripod.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Silhouette of a camera mounted on a tripod against a purple and orange dusk sky; the camera's rear screen is lit, showing a scene and intervalometer text.",
+      "subjectTags": [
+        "camera",
+        "tripod",
+        "dusk",
+        "sunset",
+        "silhouette",
+        "photography"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-26T01:52:36.736Z",
+      "sourceEtag": "c72efb6d41f2f21910ecbd8ab5dc86d7"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-26T01:52:36.736Z"
+  }
+}

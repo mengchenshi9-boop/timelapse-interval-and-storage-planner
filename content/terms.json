@@ -1,0 +1,33 @@
+{
+  "title": "Terms of Use",
+  "description": "The simple terms for using Timelapse Interval and Storage Planner: free to use, results are planning estimates, no warranty.",
+  "h1": "Terms of Use",
+  "heroText": "Short terms, in plain words, for using this site.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "use",
+      "title": "Using the site",
+      "body": "The site is free. Use it for planning your own shoots; do not abuse it with automated scraping or attempts to break it. You may stop using it at any time, and there is nothing to cancel because there is no account."
+    },
+    {
+      "id": "estimates",
+      "title": "Results are planning estimates",
+      "body": "Every output is an estimate to help you plan, not a guarantee about your camera, your card or your footage. Always confirm the interval steps and card behaviour with your own equipment — a short test shoot — before a long run. The site is not a substitute for your camera manual or for testing."
+    },
+    {
+      "id": "warranty-liability",
+      "title": "No warranty, limited liability",
+      "body": "The site is provided as is, with no warranty of accuracy or fitness for a particular purpose. To the extent the law allows, the owner is not liable for lost footage, wasted shoots, or any other loss arising from use of the site or reliance on its results."
+    },
+    {
+      "id": "independence",
+      "title": "Independence",
+      "body": "This site is independent. It is not affiliated with, endorsed by, or sponsored by any camera manufacturer or any calculator site it may mention. Product and brand names belong to their owners and are used only to describe the subject matter."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}
