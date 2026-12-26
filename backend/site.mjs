@@ -21,6 +21,7 @@ export async function receive(req,env,contact){
  const email=typeof b?.email==='string'?b.email.trim():'',message=typeof b?.message==='string'?b.message.trim():''
  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>254)return fail(400,'invalid_input')
  if(!message||message.length>5000)return fail(400,'invalid_input')
+ await env.DB.prepare('CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id TEXT PRIMARY KEY, email TEXT NOT NULL, message TEXT NOT NULL, created_at TEXT NOT NULL)').run()
  const result=await env.DB.prepare('INSERT INTO shipsite_contact_messages (id,email,message,created_at) VALUES (?,?,?,?)').bind(id,email,message,time).run()
  if(result.meta.changes!==1)throw Error()
  }else{
