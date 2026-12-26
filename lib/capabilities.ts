@@ -9,7 +9,7 @@ export const capabilityContracts: CapabilityContract[] = [
     "summary": "Computes capture interval, photo count, total recording time and storage from clip length, frame rate, recording time and photo size; the interval is placed against the camera's nearest supported step from the camera select beside the field",
     "operation": "formula",
     "params": {
-      "expression": "(record_hours * 3600 + record_minutes * 60) / (clip_minutes * 60 * fps - 1)",
+      "expression": "(record_hours * 3600 + record_minutes * 60) / ceil(clip_minutes * 60 * fps)",
       "precision": 2,
       "unit": "s"
     },
