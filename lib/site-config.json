@@ -835,5 +835,8 @@
       ]
     }
   ],
-  "footerNote": "Timelapse Interval and Storage Planner is an independent site run by its owner, not affiliated with any camera manufacturer. Results are planning estimates — verify them with your own gear before a long shoot."
+  "footerNote": "Timelapse Interval and Storage Planner is an independent site run by its owner, not affiliated with any camera manufacturer. Results are planning estimates — verify them with your own gear before a long shoot.",
+  "analyticsTags": {
+    "ga4": "G-LLKDB3PLN7"
+  }
 }
