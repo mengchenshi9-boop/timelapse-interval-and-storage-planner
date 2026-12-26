@@ -17,6 +17,7 @@ _(none yet)_
 - 2026-12-26 · Count shots at 0 ≤ t < T. Ideal interval is T/target, not T/(target−1); only target mode rounds to a camera step. — why: Owner requires actual counts after rounding: 90 s at 10 s gives 9 photos, not the 12 requested. (from run_ac128035-278)
 
 ## Open issues
+- 2026-12-26 · Event/contact writer /api/_site/events is correct but unbound: owner's Cloudflare account (b6896d041e003c093abc360f5c3a612e) is at the Workers Free 10-D1-database limit; all 10 databases belong to five other sites, so th — why: Verified live 2026-12-26: wrangler d1 list shows 10 DBs all owned by other sites; wrangler d1 create fails "maximum number of D1 databases"; check_site_setup(databaseMap=true) says database_map_unverified. Fix is owner-only: upgrade plan or delete one of the o (from run_8083c0d4-330)
 - 2026-12-26 · 成片输入框显示秒，公式参数 clip_minutes 必须先除以 60。理想间隔与相机档位分开。 — why: 20 秒 × 24 帧/秒为 480 张，7200/479 秒不等于 15 秒；首末帧跨度公式与冻结说明严格排除终点的说法矛盾。 (from run_a982ae90-37f-design)
 
 ## Lessons
