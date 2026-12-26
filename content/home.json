@@ -83,7 +83,26 @@
     {
       "id": "about",
       "title": "About this planner",
-      "body": "Timelapse Interval and Storage Planner is an independent site run by its owner. It exists for one job: working out the capture interval, frame count, recording time and storage for a shoot before you pack the camera. Everything runs in your browser — your numbers never leave your device, and the tool is free with no account. A reference point for the same job is [Omni Calculator's time lapse calculator](https://www.omnicalculator.com/other/time-lapse), which solves a standard seven-parameter sequence (page read 30 Dec 2026). This planner keeps to the same math but states its counting rule openly and checks the result against the intervals a camera can actually fire. If a result looks wrong, or your camera is missing from the comparison, write to us through the [contact form](/contact/)."
+      "body": "Timelapse Interval and Storage Planner is an independent site run by its owner, with one job: working out the capture interval, frame count, recording time and storage for a shoot before you pack the camera.",
+      "items": [
+        {
+          "title": "Everything runs in your browser",
+          "body": "Your numbers never leave your device, and the tool is free with no account."
+        },
+        {
+          "title": "The same math, stated openly",
+          "body": "A reference point for the same job is [Omni Calculator's time lapse calculator](https://www.omnicalculator.com/other/time-lapse), which solves a standard seven-parameter sequence (page read 30 Dec 2026). This planner keeps to the same math but states its counting rule openly and checks the result against the intervals a camera can actually fire."
+        },
+        {
+          "title": "Tell us when a result looks wrong",
+          "body": "If a result looks wrong, or your camera is missing from the comparison, write to us through the [contact form](/contact/)."
+        }
+      ],
+      "media": {
+        "src": "/images/dusk-tripod.png",
+        "alt": "A camera mounted on a tripod under a dusk sky, set up for a timelapse",
+        "caption": "Set the interval before you pack: the planner's inputs give capture interval, frame count, recording time and storage."
+      }
     },
     {
       "id": "limitations",

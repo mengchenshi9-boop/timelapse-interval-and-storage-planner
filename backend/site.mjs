@@ -17,13 +17,15 @@ export async function receive(req,env,contact){
  const time=new Date().toISOString(),id=crypto.randomUUID()
  try{
  if(contact){
- if(!b||Object.keys(b).some(k=>!['email','message'].includes(k))||/[\r\n]/.test(b.email))return fail(400,'invalid_input')
- const email=typeof b?.email==='string'?b.email.trim():'',message=typeof b?.message==='string'?b.message.trim():''
- if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>254)return fail(400,'invalid_input')
- if(!message||message.length>5000)return fail(400,'invalid_input')
- await env.DB.prepare('CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id TEXT PRIMARY KEY, email TEXT NOT NULL, message TEXT NOT NULL, created_at TEXT NOT NULL)').run()
- const result=await env.DB.prepare('INSERT INTO shipsite_contact_messages (id,email,message,created_at) VALUES (?,?,?,?)').bind(id,email,message,time).run()
- if(result.meta.changes!==1)throw Error()
+if(!b||Object.keys(b).some(k=>!['name','email','message'].includes(k))||/[\r\n]/.test(b.email))return fail(400,'invalid_input')
+const name=typeof b?.name==='string'?b.name.trim().slice(0,120):'',email=typeof b?.email==='string'?b.email.trim():'',message=typeof b?.message==='string'?b.message.trim():''
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>254)return fail(400,'invalid_input')
+if(!message||message.length>5000)return fail(400,'invalid_input')
+await env.DB.prepare('CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id TEXT PRIMARY KEY, path TEXT, payload TEXT NOT NULL, created_at TEXT NOT NULL)').run()
+const hex=[...crypto.getRandomValues(new Uint8Array(8))].map(v=>v.toString(16).padStart(2,'0')).join('')
+const ref=req.headers.get('referer'),path=ref&&URL.canParse(ref)?new URL(ref).pathname:'/contact/'
+const result=await env.DB.prepare('INSERT INTO shipsite_contact_messages (id,path,payload,created_at) VALUES (?,?,?,?)').bind('msg_'+hex,path,JSON.stringify({name,email,message}),time).run()
+if(result.meta.changes!==1)throw Error()
  }else{
  if(!/^(page_view|task_start|task_complete|task_error|cta_click|download|export|contact_submit)$/.test(b?.name))return fail(400,'invalid_event')
  const props=Object.fromEntries(Object.entries(b.props||{}).filter(([k,v])=>/^(site_version_id|probe|retry|operation|capability|tool|reason|error|duration_ms|format|moment|offer|variant|experiment|product|source|funnel|where|plan|tool_id)$/.test(k)&&['string','boolean','number'].includes(typeof v)&&String(v).length<160))
