@@ -22,6 +22,12 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-f79f1d8a-4fb-timelapse-inter.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
 
+# Local Wrangler development only. Named deploy environments do not inherit D1.
+[[d1_databases]]
+binding = "DB"
+database_name = "timelapse-local"
+migrations_dir = "migrations"
+
 [env.preview]
 name = "timelapse-interval-and-storage-planner-preview"
 workers_dev = true
