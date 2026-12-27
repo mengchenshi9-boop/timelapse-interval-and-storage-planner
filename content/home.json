@@ -2,7 +2,7 @@
   "title": "Time Lapse Calculator – Interval, Photos & Storage",
   "description": "Plan your time lapse before you shoot: get the capture interval, exact photo count, recording time and memory card size you need. Free, no sign-up.",
   "h1": "Time Lapse Calculator",
-  "heroText": "Enter your clip length, frame rate, total recording time and image file size, and this time lapse calculator gives you the capture interval, the exact number of photos and the storage you need — free, right in your browser, with no sign-up and nothing uploaded.",
+  "heroText": "Choose Target clip to find a camera interval, or Fixed interval to see how long your finished clip will be. This time lapse calculator runs free in your browser, with no sign-up or uploads.",
   "ctas": [
     {
       "label": "Plan my shot",
@@ -14,27 +14,31 @@
     {
       "id": "how-it-works",
       "title": "How the calculation works",
-      "body": "One formula governs every output, so the numbers always agree with each other.",
+      "body": "How many photos do you need for a time lapse? Start with the clip you want, then check how many shots fit in your recording window.",
       "steps": [
         {
           "title": "Count the frames",
-          "body": "photos = clip length × frames per second. A 20-second clip at 24 fps needs 480 frames. 24 fps is the usual playback rate for smooth motion."
+          "body": "Target photos = clip length in seconds × frames per second, rounded up to a whole photo. A 20-second clip at 24 fps needs 480 photos."
         },
         {
           "title": "Find the interval",
-          "body": "interval = total recording time ÷ (photos − 1). The first frame fires at t=0 and none fires at the end, so one fewer gap than frames is the exact count."
+          "body": "Ideal interval = recording time T in seconds ÷ target photos. Target clip mode rounds this to the nearest positive multiple of your camera step (ties round up). Fixed interval mode uses your interval without rounding."
         },
         {
           "title": "Check your camera",
-          "body": "The interval is rounded to the nearest setting your camera actually offers in its camera interval settings. A slightly longer interval stretches total recording time; a shorter one leaves margin."
+          "body": "Count shots from t = 0 up to but not including T. Actual photos = T ÷ camera interval, rounded up. At 2 s intervals, 600 s gives 300 photos and 601 s gives 301. Playback length is actual photos ÷ fps."
+        },
+        {
+          "title": "Stop by count or by time?",
+          "body": "Stop by count for an exact clip length: set the target photo count and allow (target − 1) intervals from the first shot to the last. Stop by time for a fixed recording window: a longer camera interval can leave you short, while a shorter one can capture extra photos."
         },
         {
           "title": "Size the card",
-          "body": "storage = photos × image file size. The tool suggests the next memory card size above that total, so you never fill the card on the last hour."
+          "body": "Storage = actual photos × file size. Use decimal units (1 GB = 1,000 MB). The planner suggests the next standard card size above the estimate."
         }
       ],
       "table": {
-        "caption": "Worked example: 20-second clip at 24 fps, shooting for 2 hours, 24 MB per photo",
+        "caption": "Worked example: 20-second clip at 24 fps, shooting for 2 hours, 25 MB per photo",
         "columns": [
           "Output",
           "Value",
@@ -43,7 +47,7 @@
         "rows": [
           {
             "cells": [
-              "Number of photos",
+              "Target photos",
               "480",
               "20 s × 24 fps"
             ],
@@ -52,18 +56,36 @@
           },
           {
             "cells": [
-              "Capture interval",
+              "Ideal and camera interval",
               "15 s",
-              "7200 s ÷ (480 − 1), rounded to a standard setting"
+              "7,200 s ÷ 480 = 15 s (1 s camera step)"
             ],
             "status": "working",
             "recordKey": "example-interval"
           },
           {
             "cells": [
+              "Actual photos",
+              "480",
+              "0, 15, 30, …, 7,185 s. No shot at 7,200 s."
+            ],
+            "status": "working",
+            "recordKey": "example-actual"
+          },
+          {
+            "cells": [
+              "First to last frame",
+              "7,185 s",
+              "479 gaps × 15 s"
+            ],
+            "status": "working",
+            "recordKey": "example-span"
+          },
+          {
+            "cells": [
               "Timelapse storage",
-              "about 11.3 GB",
-              "480 × 24 MB"
+              "12 GB",
+              "480 × 25 MB = 12,000 MB"
             ],
             "status": "working",
             "recordKey": "example-storage"
@@ -71,8 +93,8 @@
           {
             "cells": [
               "Suggested card",
-              "32 GB",
-              "next size above the total"
+              "16 GB",
+              "Next standard size above 12 GB"
             ],
             "status": "working",
             "recordKey": "example-card"
@@ -112,11 +134,11 @@
     },
     {
       "question": "My camera only offers fixed interval steps. What do I do?",
-      "answer": "Pick the nearest step your camera supports and let the rest of the plan follow. Shorter than the ideal interval means more photos and a smoother clip; longer means fewer photos and a longer total recording time. The camera's manual lists the exact steps it offers — check it before you set out."
+      "answer": "Check the camera manual and enter the step under More options. Compare the actual count with your target. If you are short, choose a shorter fixed interval or extend the recording window."
     },
     {
       "question": "How much spare memory card should I carry?",
-      "answer": "Advertised card capacity is measured in different units than file sizes, so a '64 GB' card holds slightly less than 64,000 MB of photos. Add roughly 15–20% margin over the calculated storage, and keep a spare card for the test frames and any second take."
+      "answer": "The planner uses decimal capacity (1 GB = 1,000 MB). Check free space after formatting and carry a spare for test shots, larger files or another take."
     },
     {
       "question": "Can I use these numbers for a sunset-to-night shoot?",
@@ -158,7 +180,7 @@
             "name": "My camera only offers fixed interval steps. What do I do?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pick the nearest step your camera supports. Shorter than the ideal interval means more photos and a smoother clip; longer means fewer photos and a longer total recording time."
+              "text": "Check the camera manual and enter the step under More options. Compare the actual count with your target. If you are short, choose a shorter fixed interval or extend the recording window."
             }
           },
           {
@@ -166,7 +188,7 @@
             "name": "How much spare memory card should I carry?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Add roughly 15–20% margin over the calculated storage, and keep a spare card for test frames and a second take."
+              "text": "The planner uses decimal capacity (1 GB = 1,000 MB). Check free space after formatting and carry a spare for test shots, larger files or another take."
             }
           },
           {
