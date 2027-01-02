@@ -20,6 +20,13 @@ type Recorded = { name: string; path: string; at: string; props?: Props; kit?: b
 
 const canonical = (name: string) => Object.prototype.hasOwnProperty.call(eventAliases, name) ? eventAliases[name] : name;
 const NAME = /^[a-z][a-z0-9_]{1,39}$/;
+/** Only the Worker writes these (checkout_started after the provider checkout
+ *  exists; checkout_completed, purchase, refund and paid_task after verified
+ *  money movement; plus the expired, failed and error twins), straight into
+ *  shipsite_events. A page never dispatches them — the events route would
+ *  refuse them with a 400 and store nothing — so the kit drops them before
+ *  recording or sending anything. */
+const SERVER_ONLY = /^(?:checkout_started|checkout_completed|checkout_error|checkout_expired|payment_failed|purchase|refund|paid_task)$/;
 const ROUTE = "/api/_site/events";
 /** The same step of the same attempt on the same page within this long is one step. */
 const REPEAT_MS = 1_000;
@@ -188,13 +195,18 @@ export function track(name: string, props: Readonly<Record<string, unknown>> = {
   const w = win();
   if (!w || !NAME.test(name)) return;
   name = canonical(name);
+  // Money events are the Worker's alone; a page, including an alias such as
+  // checkout_start, never dispatches one (the route would answer 400).
+  if (SERVER_ONLY.test(name)) return;
   if (name === "cta_click") for (const send of pending) send();
   const path = options.path || w.location.pathname || "/";
   if (name.startsWith("sample_share_") && (!mayLink() || !visitId())) return;
   // Older helpers pass untyped records. Filter before recording or forwarding.
   const body: Props = {};
   for (const [field, value] of Object.entries(props ?? {})) {
-    if (field === "__proto__" || field === "site_version_id") continue;
+    // Build markers come from the deployment only: a caller — a page, a form,
+    // a query string — can never name a build or a commit.
+    if (field === "__proto__" || field === "site_version_id" || field === "site_commit_sha") continue;
     if (typeof value === "string" || typeof value === "boolean" ||
         (typeof value === "number" && Number.isFinite(value))) body[field] = value;
   }
@@ -241,23 +253,41 @@ export function track(name: string, props: Readonly<Record<string, unknown>> = {
   const firstParty: Props = name === "page_view" && sid && typeof ref === "string" && /^[0-9a-f]{16}$/.test(ref)
     ? { ...body, ref } : body;
   // Capture the build that rendered this page, including an old tab after a release.
-  // Only the site's own endpoint receives this marker. It is never a visit id.
+  // Only the site's own endpoint receives these markers. They are never a visit id.
   // A cached HTML document and its scripts can come from different releases.
   // Keep the event unassigned if two sources disagree, even on duplicate tags.
-  const versions = new Set<unknown>();
+  // A validated site_version_id (ver_…) from the deployed build wins; only
+  // otherwise does the build's own immutable 40-hex lowercase commit label
+  // the event as site_commit_sha. Candidates are validated before they count,
+  // so an injected or forged value can never name a build, and when the
+  // deployment provides neither marker the event carries none — never a value
+  // inferred from time, branch or request.
+  const VERSION = /^ver_[a-zA-Z0-9_.-]{1,124}$/;
+  const COMMIT = /^[0-9a-f]{40}$/;
+  const versions = new Set<string>();
+  const commits = new Set<string>();
   try {
     const build = process.env.NEXT_PUBLIC_SHIPSITE_VERSION_ID;
-    if (build) versions.add(build);
+    if (typeof build === "string" && VERSION.test(build)) versions.add(build);
+    const sha = process.env.NEXT_PUBLIC_SHIPSITE_COMMIT_SHA;
+    if (typeof sha === "string" && COMMIT.test(sha)) commits.add(sha);
   } catch { /* static bundles without process */ }
-  const selector = 'meta[name="shipsite-version"]';
+  const selector = 'meta[name="shipsite-version"], meta[name="shipsite-commit"]';
   const markers = w.document?.querySelectorAll?.(selector) ?? [w.document?.querySelector?.(selector)];
-  for (const marker of markers) if (marker?.content) versions.add(marker.content);
-  const version = versions.size === 1 ? versions.values().next().value : undefined;
+  for (const node of markers) {
+    const value = node?.content;
+    if (!value) continue;
+    if (VERSION.test(value)) versions.add(value);
+    else if (COMMIT.test(value)) commits.add(value);
+  }
+  const marker: Props = versions.size === 1 ? { site_version_id: versions.values().next().value as string }
+    : commits.size === 1 ? { site_commit_sha: commits.values().next().value as string } : {};
   // Some deployed Workers take the first 12 properties before validating them.
   // Put attribution and exclusion fields ahead of optional tool details, only
   // after stripping disallowed identifiers and caller-provided versions.
   const tagged: Props = {};
-  if (typeof version === "string" && /^ver_[a-zA-Z0-9_.-]{1,124}$/.test(version)) tagged.site_version_id = version;
+  if (marker.site_version_id) tagged.site_version_id = marker.site_version_id;
+  else if (marker.site_commit_sha) tagged.site_commit_sha = marker.site_commit_sha;
   for (const field of ["probe", "entrance", "attempt_id", "ref", "retry", "sample", "demo", "source", "offer_id", "variant", "moment", "plan_id"]) {
     const value = firstParty[field];
     if (value !== undefined) tagged[field] = value;
